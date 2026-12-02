@@ -20,5 +20,4 @@
 #### Problems that i tested
 <a href="https://solved.ac/u/lighter/bookmarks/lighter_reviewed">
     <img src="https://onlinejudgeimages.s3-ap-northeast-1.amazonaws.com/images/boj-og.png" width="30%"/>
-    <br> Go To Link
 </a>
