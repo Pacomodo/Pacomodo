@@ -71,19 +71,6 @@ programming, and solving challenging problems.
 
 </div>
 
-## 📊 GitHub Activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Pacomodo&show_icons=true&theme=transparent&hide_border=true&rank_icon=github" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pacomodo&layout=compact&theme=transparent&hide_border=true" width="41%"/>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Pacomodo&theme=github-compact&hide_border=true&area=true" width="98%"/>
-
-</div>
-
 ---
 
 <div align="center">
