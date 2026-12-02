@@ -5,7 +5,7 @@
 - SCSA(Samsung Convergence Software Academy) 25th (25.07~26.01)
 - Samsung Electronics (26.03~)
 
-[![Tistory's Badge](https://github-readme-tistory-card.vercel.app/api/badge?name=lighter)](https://lighter.tistory.com)
+[![Tistory](https://shields.io)](https://lighter.tistory.com)
 [![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=lighter)](https://solved.ac/lighter)
 <a href="https://codeforces.com/profile/Pacomodo" target="_blank"><img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=flat-square&logo=Codeforces&logoColor=white"/></a>
 <a href="https://atcoder.jp/users/Pacomodo" target="_blank"><img src="https://img.shields.io/badge/Atcoder-000000?style=flat-square&logo=Codeforces&logoColor=white"/></a>
