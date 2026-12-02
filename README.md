@@ -1,7 +1,9 @@
 ## 안녕하세요~^^
 ### Profile
-- Korea Univ 20 (Major: Mathematics / Minor: Computer Science)
-- SSAFY 13th
+- Korea Univ 20 (Major: Mathematics / Minor: Computer Science) (20.03~25.02)
+- SSAFY 13th (25.01~25.07)
+- SCSA(Samsung Convergence Software Academy) 25th (25.07~26.01)
+- Samsung Electronics (26.03~)
 
 [![Tistory's Badge](https://github-readme-tistory-card.vercel.app/api/badge?name=lighter)](https://lighter.tistory.com)
 [![Solved.ac프로필](http://mazassumnida.wtf/api/mini/generate_badge?boj=lighter)](https://solved.ac/lighter)
@@ -17,7 +19,7 @@
 #### Atcoder
 [![Atcoder Profile](https://atcoder-badge.kro.kr?id=Pacomodo)](https://atcoder.jp/users/Pacomodo)
 #### Problems that i tested
-<a href="https://www.acmicpc.net/problemset?sort=no_asc&author=lighter&author_type=19">
+<a href="https://solved.ac/u/lighter/bookmarks/lighter_reviewed">
     <img src="https://onlinejudgeimages.s3-ap-northeast-1.amazonaws.com/images/boj-og.png" width="30%"/>
     <br> Go To Link
 </a>
