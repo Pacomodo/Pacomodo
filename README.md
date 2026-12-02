@@ -21,7 +21,7 @@
 
 </div>
 
-## 👋 About Me
+## About Me
 
 Exploring the intersection of mathematics, 
 algorithms, and software engineering.
@@ -29,7 +29,7 @@ algorithms, and software engineering.
 Interested in mathematical thinking, competitive 
 programming, and solving challenging problems.
 
-## 🎓 Education & Experience
+## Education & Experience
 
 | Period | Organization | Description |
 |:---|:---|:---|
@@ -38,7 +38,7 @@ programming, and solving challenging problems.
 | 2025.01 – 2025.07 | **SSAFY** | Samsung Software Academy For Youth · 13th |
 | 2020.03 – 2025.02 | **Korea University** | Major in Mathematics / Minor in Computer Science |
 
-## 🧩 Problem Solving & Competitive Programming
+## Problem Solving & Competitive Programming
 
 <div align="center">
 
@@ -57,7 +57,7 @@ programming, and solving challenging problems.
 
 </div>
 
-## 📝 Problem Reviewing & Testing
+## Problem Reviewing & Testing
 
 <div align="center">
 
