@@ -13,9 +13,8 @@
 <a href="mailto:dpdud0824@naver.com" target="_blank"><img src="https://img.shields.io/badge/dpdud0824@naver.com-03C75A?style=flat-square&logo=Naver&logoColor=white"/></a>
 <br>
 ### Problem Solving / Competitive Programming
-#### Solved.ac Tier
+#### Solved.ac / Atcoder Profile
 [![Solved.ac Profile](http://mazassumnida.wtf/api/v2/generate_badge?boj=lighter)](https://solved.ac/lighter/)
-#### Atcoder
 [![Atcoder Profile](https://atcoder-badge.kro.kr?id=Pacomodo)](https://atcoder.jp/users/Pacomodo)
 #### Problems that i tested
 <a href="https://solved.ac/u/lighter/bookmarks/lighter_reviewed">
