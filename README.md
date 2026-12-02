@@ -49,12 +49,6 @@ programming, and solving challenging problems.
   <img src="https://atcoder-badge.kro.kr?id=Pacomodo" height="165"/>
 </a>
 
-<br/>
-
-<a href="https://solved.ac/lighter">
-  <img src="https://mazandi.herokuapp.com/api?handle=lighter&theme=dark"/>
-</a>
-
 </div>
 
 ## Problem Reviewing & Testing
